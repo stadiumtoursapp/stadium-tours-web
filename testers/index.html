@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Become a tester · Stadium Tours</title>
+<meta name="description" content="Try Stadium Tours free in your browser: map and track the ballparks and stadiums you’ve visited. Join the free beta tester list with just your email.">
+<meta name="theme-color" content="#F5E6C8">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<style>
+:root{color-scheme:light;--cream:#F5E6C8;--paper:#FFF8EA;--navy:#1B365D;--navy2:#142A49;--brick:#8B3A3A;--gold:#B8963E;--goldline:#C9A24A;--muted:#5C4E3C;--line:#D9C49A;--ink:#1B365D}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.55 Georgia,"Times New Roman",Times,serif}
+main{max-width:1080px;margin:0 auto;padding:16px 18px 60px}
+a{color:var(--navy)}
+.skip{position:absolute;left:-10000px}
+.skip:focus{left:12px;top:12px;background:var(--paper);padding:8px 12px;z-index:5;border:2px solid var(--navy)}
+.brand{display:flex;align-items:center;gap:12px;padding-bottom:10px;border-bottom:3px double var(--gold)}
+.brand svg{width:44px;height:45px;display:block}
+.brand svg path[fill="#000000"]{fill:#1B365D}
+.k{font:600 11px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.wordmark{font-weight:800;font-size:18px;letter-spacing:4px;text-transform:uppercase;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.grid{display:grid;gap:18px;margin-top:16px}
+@media (min-width:860px){.grid{grid-template-columns:1.05fr 1fr;gap:48px;align-items:start}.intro{position:sticky;top:24px}}
+.beta{display:inline-block;font:700 12px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:1.6px;text-transform:uppercase;color:var(--navy);border:1.5px solid var(--gold);background:var(--paper);border-radius:999px;padding:7px 12px;margin:0 0 12px}
+h1{font-size:32px;line-height:1.1;margin:0 0 8px;letter-spacing:-.3px}
+@media (min-width:860px){h1{font-size:42px}}
+.tag{font-style:italic;font-size:17px;margin:0 0 14px}
+.lead{margin:0 0 14px;font-size:17px}
+.try{display:block;text-align:center;font:700 19px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:16px 20px;border-radius:12px;background:var(--brick);color:#fff;text-decoration:none;border:2px solid var(--brick);min-height:56px}
+.try:hover{background:#742F2F}
+.trynote{font-size:14.5px;color:var(--muted);margin:8px 0 0;text-align:center}
+ul.perks{padding-left:20px;margin:18px 0 6px}
+ul.perks li{margin:5px 0}
+.srcnote,.sporttip{font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--navy);background:var(--paper);border-left:4px solid var(--gold);padding:7px 10px;margin:12px 0 0}
+.card{background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--navy);border-radius:14px;padding:20px 18px 22px;box-shadow:0 2px 0 rgba(27,54,93,.08)}
+.card h2{margin:0 0 4px;font-size:24px;line-height:1.2}
+.card .sub{margin:0 0 6px;color:var(--muted);font-size:15.5px}
+label,.lbl{display:block;font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:16px 0 6px}
+.req{color:var(--muted);font-weight:400}
+input[type=text],input[type=email],select{width:100%;font:inherit;font-size:17px;padding:12px;border:1.5px solid #B9A57C;border-radius:10px;background:#fff;color:var(--ink);min-height:48px}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+input[aria-invalid=true]{border-color:var(--brick);border-width:2px}
+details.more{margin-top:16px;border:1px dashed #B9A57C;border-radius:10px;padding:4px 12px 6px;background:#fff}
+details.more summary{cursor:pointer;font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:10px 0;min-height:44px;color:var(--navy)}
+details.more .inner{padding-bottom:10px}
+.choices{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:0}
+.choices legend{padding:0}
+.choice{position:relative}
+.choice input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.choice span{display:inline-flex;align-items:center;border:1.5px solid #B9A57C;border-radius:999px;padding:9px 14px;min-height:44px;font:15px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff}
+.choice input:checked+span{background:var(--navy);color:#fff;border-color:var(--navy)}
+.choice input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.consent{display:flex;gap:10px;align-items:flex-start;margin:18px 0 4px;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.consent input{width:24px;height:24px;margin:0;accent-color:var(--navy);flex:none}
+.hp{position:absolute!important;left:-10000px;width:1px;height:1px;overflow:hidden}
+button.go{width:100%;margin-top:16px;font:700 18px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:15px;border-radius:12px;border:2px solid var(--navy);background:var(--navy);color:#fff;min-height:54px;cursor:pointer}
+button.go.secondary{background:#fff;color:var(--navy)}
+button[disabled]{opacity:.65;cursor:progress}
+.fine{font:13.5px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--muted);margin:12px 0 0}
+.fine a{display:inline-block;padding:12px 4px;margin:-12px 0}
+.err{color:#5E2222;background:#FBEDEA;border:2px solid var(--brick);border-radius:10px;padding:10px 12px;margin-top:14px;font:600 15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.done h2{margin:0 0 8px;font-size:27px}
+.next{margin:14px 0 4px;padding-left:22px}
+.next li{margin:6px 0}
+.btnlink{display:block;text-align:center;margin-top:14px;font:700 19px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:16px 20px;border-radius:12px;border:2px solid var(--brick);background:var(--brick);color:#fff;text-decoration:none;min-height:56px}
+details.howto{margin-top:16px;border-top:1px solid var(--line);padding-top:6px}
+details.howto summary{cursor:pointer;font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:10px 0;min-height:44px}
+details.howto ol{padding-left:20px;margin:6px 0}
+.small{font-size:14px;color:var(--muted)}
+footer{margin-top:36px;color:var(--muted);font:13.5px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;border-top:3px double var(--gold);padding-top:14px}
+footer a{display:inline-block;padding:8px 4px;min-height:44px;color:var(--navy)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head><body><main>
+<a class="skip" href="#email">Skip to the sign-up form</a>
+<header class="brand">
+  <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1050" width="1024" height="1050"><g transform="translate(0.00 0.00) scale(1.00000)"><defs><mask id="m1" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><rect width="1024" height="1024" fill="#fff"/><rect x="257" y="237" width="510" height="236" rx="118" fill="none" stroke="#000" stroke-width="40"/><g transform="translate(512 355) rotate(34)"><path d="M0 -250 L78 0 L0 250 L-78 0 Z" fill="#fff" stroke="#fff" stroke-width="44" stroke-linejoin="miter"/><path d="M0 -250 L78 0 L0 250 L-78 0 Z" fill="#000"/><circle r="24" fill="#fff"/></g></mask></defs><path d="M172 330 A210 210 0 0 1 382 120 L642 120 A210 210 0 0 1 852 330 L852 450 C852 640 650 790 512 930 C374 790 172 640 172 450 Z" fill="#000000" mask="url(#m1)"/></g></svg>
+  <div><div class="wordmark">Stadium Tours</div><div class="k">The Away Game Co.</div></div>
+</header>
+
+<div class="grid">
+<section class="intro" aria-labelledby="h1">
+  <p class="beta">Free beta · early preview</p>
+  <h1 id="h1">Map every ballpark and stadium you’ve visited</h1>
+  <p class="tag">For the love of the game. For the love of the journey.</p>
+  <p class="lead">Track the venues you’ve been to, save memories and photos, and plan the next trip. Try it right now in your browser. No download, no account needed.</p>
+  <a class="try" id="trynow" href="../?src=testers-try">Try it now</a>
+  <p class="trynote">Opens the web app in this browser. Works on iPhone, iPad, Android and computers.</p>
+  <div class="srcnote" id="srcnote" hidden></div>
+  <div class="sporttip" id="sporttip" hidden></div>
+</section>
+
+<section aria-label="Tester sign-up">
+<form id="f" class="card" novalidate>
+  <h2>Become a tester</h2>
+  <p class="sub">Join the free beta tester list with just your email. We’ll email you now and then about testing. No spam, unsubscribe anytime.</p>
+
+  <label for="email">Email <span class="req">(required)</span></label>
+  <input id="email" name="email" type="email" maxlength="254" autocomplete="email" inputmode="email" required aria-describedby="err">
+
+  <div class="hp" aria-hidden="true">
+    <label for="website">Website</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <label class="consent"><input id="consent" name="consent" type="checkbox" required aria-describedby="err"><span>OK to email me about testing Stadium Tours. No spam; unsubscribe anytime.</span></label>
+
+  <details class="more" id="more">
+    <summary>Add optional details (name, device, team, sports)</summary>
+    <div class="inner">
+      <label for="first">First name <span class="req">(optional)</span></label>
+      <input id="first" name="first_name" type="text" maxlength="60" autocomplete="given-name">
+
+      <fieldset class="choices" style="display:block;border:0;padding:0;margin:0">
+        <legend class="lbl" id="devlbl">What will you test on? <span class="req">(optional)</span></legend>
+        <div class="choices" role="radiogroup" aria-labelledby="devlbl" style="margin-top:6px">
+          <label class="choice"><input type="radio" name="device" value="iphone"><span>iPhone</span></label>
+          <label class="choice"><input type="radio" name="device" value="ipad"><span>iPad</span></label>
+          <label class="choice"><input type="radio" name="device" value="android_phone"><span>Android phone</span></label>
+          <label class="choice"><input type="radio" name="device" value="android_tablet"><span>Android tablet / foldable</span></label>
+        </div>
+      </fieldset>
+
+      <label for="team">Favorite team <span class="req">(optional)</span></label>
+      <input id="team" name="favorite_team" type="text" maxlength="80" list="teams" placeholder="Start typing, or pick from the list" autocomplete="off">
+  <datalist id="teams"><option value="Arizona Diamondbacks" label="Baseball (MLB)"></option><option value="Athletics" label="Baseball (MLB)"></option><option value="Atlanta Braves" label="Baseball (MLB)"></option><option value="Baltimore Orioles" label="Baseball (MLB)"></option><option value="Boston Red Sox" label="Baseball (MLB)"></option><option value="Chicago Cubs" label="Baseball (MLB)"></option><option value="Chicago White Sox" label="Baseball (MLB)"></option><option value="Cincinnati Reds" label="Baseball (MLB)"></option><option value="Cleveland Guardians" label="Baseball (MLB)"></option><option value="Colorado Rockies" label="Baseball (MLB)"></option><option value="Detroit Tigers" label="Baseball (MLB)"></option><option value="Houston Astros" label="Baseball (MLB)"></option><option value="Kansas City Royals" label="Baseball (MLB)"></option><option value="Los Angeles Angels" label="Baseball (MLB)"></option><option value="Los Angeles Dodgers" label="Baseball (MLB)"></option><option value="Miami Marlins" label="Baseball (MLB)"></option><option value="Milwaukee Brewers" label="Baseball (MLB)"></option><option value="Minnesota Twins" label="Baseball (MLB)"></option><option value="New York Mets" label="Baseball (MLB)"></option><option value="New York Yankees" label="Baseball (MLB)"></option><option value="Philadelphia Phillies" label="Baseball (MLB)"></option><option value="Pittsburgh Pirates" label="Baseball (MLB)"></option><option value="San Diego Padres" label="Baseball (MLB)"></option><option value="San Francisco Giants" label="Baseball (MLB)"></option><option value="Seattle Mariners" label="Baseball (MLB)"></option><option value="St. Louis Cardinals" label="Baseball (MLB)"></option><option value="Tampa Bay Rays" label="Baseball (MLB)"></option><option value="Texas Rangers" label="Baseball (MLB)"></option><option value="Toronto Blue Jays" label="Baseball (MLB)"></option><option value="Washington Nationals" label="Baseball (MLB)"></option>
+<option value="Arizona Cardinals" label="Football (NFL)"></option><option value="Atlanta Falcons" label="Football (NFL)"></option><option value="Baltimore Ravens" label="Football (NFL)"></option><option value="Buffalo Bills" label="Football (NFL)"></option><option value="Carolina Panthers" label="Football (NFL)"></option><option value="Chicago Bears" label="Football (NFL)"></option><option value="Cincinnati Bengals" label="Football (NFL)"></option><option value="Cleveland Browns" label="Football (NFL)"></option><option value="Dallas Cowboys" label="Football (NFL)"></option><option value="Denver Broncos" label="Football (NFL)"></option><option value="Detroit Lions" label="Football (NFL)"></option><option value="Green Bay Packers" label="Football (NFL)"></option><option value="Houston Texans" label="Football (NFL)"></option><option value="Indianapolis Colts" label="Football (NFL)"></option><option value="Jacksonville Jaguars" label="Football (NFL)"></option><option value="Kansas City Chiefs" label="Football (NFL)"></option><option value="Las Vegas Raiders" label="Football (NFL)"></option><option value="Los Angeles Chargers" label="Football (NFL)"></option><option value="Los Angeles Rams" label="Football (NFL)"></option><option value="Miami Dolphins" label="Football (NFL)"></option><option value="Minnesota Vikings" label="Football (NFL)"></option><option value="New England Patriots" label="Football (NFL)"></option><option value="New Orleans Saints" label="Football (NFL)"></option><option value="New York Giants" label="Football (NFL)"></option><option value="New York Jets" label="Football (NFL)"></option><option value="Philadelphia Eagles" label="Football (NFL)"></option><option value="Pittsburgh Steelers" label="Football (NFL)"></option><option value="San Francisco 49ers" label="Football (NFL)"></option><option value="Seattle Seahawks" label="Football (NFL)"></option><option value="Tampa Bay Buccaneers" label="Football (NFL)"></option><option value="Tennessee Titans" label="Football (NFL)"></option><option value="Washington Commanders" label="Football (NFL)"></option>
+<option value="Atlanta Hawks" label="Basketball (NBA)"></option><option value="Boston Celtics" label="Basketball (NBA)"></option><option value="Brooklyn Nets" label="Basketball (NBA)"></option><option value="Charlotte Hornets" label="Basketball (NBA)"></option><option value="Chicago Bulls" label="Basketball (NBA)"></option><option value="Cleveland Cavaliers" label="Basketball (NBA)"></option><option value="Dallas Mavericks" label="Basketball (NBA)"></option><option value="Denver Nuggets" label="Basketball (NBA)"></option><option value="Detroit Pistons" label="Basketball (NBA)"></option><option value="Golden State Warriors" label="Basketball (NBA)"></option><option value="Houston Rockets" label="Basketball (NBA)"></option><option value="Indiana Pacers" label="Basketball (NBA)"></option><option value="LA Clippers" label="Basketball (NBA)"></option><option value="Los Angeles Lakers" label="Basketball (NBA)"></option><option value="Memphis Grizzlies" label="Basketball (NBA)"></option><option value="Miami Heat" label="Basketball (NBA)"></option><option value="Milwaukee Bucks" label="Basketball (NBA)"></option><option value="Minnesota Timberwolves" label="Basketball (NBA)"></option><option value="New Orleans Pelicans" label="Basketball (NBA)"></option><option value="New York Knicks" label="Basketball (NBA)"></option><option value="Oklahoma City Thunder" label="Basketball (NBA)"></option><option value="Orlando Magic" label="Basketball (NBA)"></option><option value="Philadelphia 76ers" label="Basketball (NBA)"></option><option value="Phoenix Suns" label="Basketball (NBA)"></option><option value="Portland Trail Blazers" label="Basketball (NBA)"></option><option value="Sacramento Kings" label="Basketball (NBA)"></option><option value="San Antonio Spurs" label="Basketball (NBA)"></option><option value="Toronto Raptors" label="Basketball (NBA)"></option><option value="Utah Jazz" label="Basketball (NBA)"></option><option value="Washington Wizards" label="Basketball (NBA)"></option>
+<option value="Anaheim Ducks" label="Hockey (NHL)"></option><option value="Boston Bruins" label="Hockey (NHL)"></option><option value="Buffalo Sabres" label="Hockey (NHL)"></option><option value="Calgary Flames" label="Hockey (NHL)"></option><option value="Carolina Hurricanes" label="Hockey (NHL)"></option><option value="Chicago Blackhawks" label="Hockey (NHL)"></option><option value="Colorado Avalanche" label="Hockey (NHL)"></option><option value="Columbus Blue Jackets" label="Hockey (NHL)"></option><option value="Dallas Stars" label="Hockey (NHL)"></option><option value="Detroit Red Wings" label="Hockey (NHL)"></option><option value="Edmonton Oilers" label="Hockey (NHL)"></option><option value="Florida Panthers" label="Hockey (NHL)"></option><option value="Los Angeles Kings" label="Hockey (NHL)"></option><option value="Minnesota Wild" label="Hockey (NHL)"></option><option value="Montreal Canadiens" label="Hockey (NHL)"></option><option value="Nashville Predators" label="Hockey (NHL)"></option><option value="New Jersey Devils" label="Hockey (NHL)"></option><option value="New York Islanders" label="Hockey (NHL)"></option><option value="New York Rangers" label="Hockey (NHL)"></option><option value="Ottawa Senators" label="Hockey (NHL)"></option><option value="Philadelphia Flyers" label="Hockey (NHL)"></option><option value="Pittsburgh Penguins" label="Hockey (NHL)"></option><option value="San Jose Sharks" label="Hockey (NHL)"></option><option value="Seattle Kraken" label="Hockey (NHL)"></option><option value="St. Louis Blues" label="Hockey (NHL)"></option><option value="Tampa Bay Lightning" label="Hockey (NHL)"></option><option value="Toronto Maple Leafs" label="Hockey (NHL)"></option><option value="Utah Mammoth" label="Hockey (NHL)"></option><option value="Vancouver Canucks" label="Hockey (NHL)"></option><option value="Vegas Golden Knights" label="Hockey (NHL)"></option><option value="Washington Capitals" label="Hockey (NHL)"></option><option value="Winnipeg Jets" label="Hockey (NHL)"></option></datalist>
+
+      <div class="lbl" id="sportslbl">Sports you follow <span class="req">(pick any)</span></div>
+      <div class="choices" role="group" aria-labelledby="sportslbl">
+        <label class="choice"><input type="checkbox" name="sports" value="MLB"><span>Baseball (MLB)</span></label>
+        <label class="choice"><input type="checkbox" name="sports" value="NFL"><span>Football (NFL)</span></label>
+        <label class="choice"><input type="checkbox" name="sports" value="NBA"><span>Basketball (NBA)</span></label>
+        <label class="choice"><input type="checkbox" name="sports" value="NHL"><span>Hockey (NHL)</span></label>
+      </div>
+
+      <label for="heard">How did you hear about us? <span class="req">(optional)</span></label>
+      <select id="heard" name="heard">
+        <option value="">Choose one…</option>
+        <option value="tiktok">TikTok</option>
+        <option value="instagram">Instagram</option>
+        <option value="facebook">Facebook</option>
+        <option value="youtube">YouTube</option>
+        <option value="x">X</option>
+        <option value="etsy">Etsy shop</option>
+        <option value="qr">QR code</option>
+        <option value="friend">Friend or family</option>
+        <option value="other">Somewhere else</option>
+      </select>
+
+      <div id="leaguewrap" hidden>
+        <label for="league">Which league brought you here? <span class="req">(optional)</span></label>
+        <select id="league" name="league">
+          <option value="">Choose one…</option>
+          <option value="mlb">Baseball (MLB)</option>
+          <option value="nfl">Football (NFL)</option>
+          <option value="nba">Basketball (NBA)</option>
+          <option value="nhl">Hockey (NHL)</option>
+          <option value="pwhl">Women’s hockey (PWHL)</option>
+          <option value="other">Something else</option>
+        </select>
+      </div>
+    </div>
+  </details>
+
+  <div class="err" id="err" role="alert" hidden></div>
+  <button type="submit" class="go" id="go">Join the tester list</button>
+  <p class="fine">We only use your email to contact you about testing. See our <a href="../privacy/">privacy policy</a>.</p>
+</form>
+
+<div class="done card" id="done" hidden tabindex="-1" aria-labelledby="doneh">
+  <h2 id="doneh">You’re on the list<span id="thanks"></span>!</h2>
+  <p>Thanks for signing up to test Stadium Tours.</p>
+  <a class="btnlink" id="openapp" href="https://stadiumtoursapp.github.io/stadium-tours-web/?src=testers">Open Stadium Tours</a>
+  <h3 style="margin:20px 0 4px;font-size:19px">What happens next</h3>
+  <ol class="next">
+    <li><strong>Try it now</strong> in your browser with the button above. No download or account needed.</li>
+    <li><strong>We’ll email you</strong> now and then about testing, such as when new test versions are ready.</li>
+    <li><strong>Tell us what you think</strong> by replying to any of our emails.</li>
+  </ol>
+  <details class="howto" id="howto">
+    <summary>Other ways to open it (Home Screen or Expo Go)</summary>
+    <ol>
+      <li><strong>Keep it like an app:</strong> on iPhone or iPad, open it in Safari, tap the Share button, then <em>Add to Home Screen</em>.</li>
+      <li><strong>Expo Go (optional):</strong> install the free <em>Expo Go</em> app from the App Store or Google Play. We’ll email you a link that opens Stadium Tours inside Expo Go.</li>
+    </ol>
+    <p class="small">Your visits, notes and photos stay on your device unless you make an account and turn on backup.</p>
+  </details>
+
+</div>
+</section>
+</div>
+<footer>
+  <a href="../">Open the app</a> · <a href="../privacy/">Privacy policy</a> · <a href="../terms/">Terms</a> · <a href="../credits/">Data sources &amp; credits</a><br>
+  Independent fan project. Not affiliated with any league or team. Team and league names are used only to describe them.
+</footer>
+</main>
+<script>
+(function () {
+  // Public Supabase settings (the publishable key is meant for public pages; the database only lets it call the sign-up function).
+  var SUPABASE_URL = 'https://qjqftiyiteqrhfeuvjwr.supabase.co';
+  var SUPABASE_KEY = 'sb_publishable_3Z1L9tKVvjULAngoPN13Zg_lWYK2ylC';
+  // Anonymous usage counts for this page (PostHog project token, public by design). Filled in at publish time from
+  // POSTHOG_KEY by scripts/inject-testers-analytics.mjs. Left as the placeholder = counts are off.
+  var PH_KEY = 'phc_wJMe54m3JBaCR4y6MxDd4rh3L9b3YABmUhd9FNAqhC7g';
+  var KNOWN = { tiktok: 'TikTok', instagram: 'Instagram', facebook: 'Facebook', youtube: 'YouTube', x: 'X', etsy: 'Etsy shop', qr: 'QR code', friend: 'Friend or family' };
+  var params = new URLSearchParams(location.search);
+  // v0.38: friendly words for PWHL links (the code itself is still what gets saved in "source").
+  var PWHL_SRC = { 'pwhl': 'From our PWHL link.', 'x-pwhl': 'From our PWHL post on X.', 'instagram-pwhl': 'From our PWHL post on Instagram.', 'tiktok-pwhl': 'From our PWHL post on TikTok.', 'facebook-pwhl': 'From our PWHL post on Facebook.', 'threads-pwhl': 'From our PWHL post on Threads.' };
+  // v0.39: friendly words for Triple-A links (the code itself is still what gets saved in "source").
+  var AAA_SRC = { 'aaa': 'From our Triple-A link.', 'x-aaa': 'From our Triple-A post on X.', 'instagram-aaa': 'From our Triple-A post on Instagram.', 'tiktok-aaa': 'From our Triple-A post on TikTok.', 'facebook-aaa': 'From our Triple-A post on Facebook.', 'threads-aaa': 'From our Triple-A post on Threads.' };
+  // v0.40: friendly words for MLS links (the code itself is still what gets saved in "source").
+  var MLS_SRC = { 'mls': 'From our MLS link.', 'x-mls': 'From our MLS post on X.', 'instagram-mls': 'From our MLS post on Instagram.', 'tiktok-mls': 'From our MLS post on TikTok.', 'facebook-mls': 'From our MLS post on Facebook.', 'threads-mls': 'From our MLS post on Threads.' };
+  // v0.41: friendly words for Double-A links (the code itself is still what gets saved in "source").
+  var AA_SRC = { 'aa': 'From our Double-A link.', 'double-a': 'From our Double-A link.', 'x-aa': 'From our Double-A post on X.', 'instagram-aa': 'From our Double-A post on Instagram.', 'tiktok-aa': 'From our Double-A post on TikTok.', 'facebook-aa': 'From our Double-A post on Facebook.', 'threads-aa': 'From our Double-A post on Threads.' };
+  // v0.42: friendly words for NASCAR links (the code itself is still what gets saved in "source").
+  var NASCAR_SRC = { 'nascar': 'From our NASCAR link.', 'x-nascar': 'From our NASCAR post on X.', 'instagram-nascar': 'From our NASCAR post on Instagram.', 'tiktok-nascar': 'From our NASCAR post on TikTok.', 'facebook-nascar': 'From our NASCAR post on Facebook.', 'threads-nascar': 'From our NASCAR post on Threads.' };
+  // v0.43: friendly words for Formula 1 links (the code itself is still what gets saved in "source").
+  var F1_SRC = { 'f1': 'From our Formula 1 link.', 'formula-1': 'From our Formula 1 link.', 'x-f1': 'From our Formula 1 post on X.', 'instagram-f1': 'From our Formula 1 post on Instagram.', 'tiktok-f1': 'From our Formula 1 post on TikTok.', 'facebook-f1': 'From our Formula 1 post on Facebook.', 'threads-f1': 'From our Formula 1 post on Threads.' };
+  // v0.44: friendly words for Banana Ball links (the code itself is still what gets saved in "source").
+  var BANANA_SRC = { 'bananaball': 'From our Banana Ball link.', 'bananas': 'From our Banana Ball link.', 'x-bananaball': 'From our Banana Ball post on X.', 'instagram-bananaball': 'From our Banana Ball post on Instagram.', 'tiktok-bananaball': 'From our Banana Ball post on TikTok.', 'facebook-bananaball': 'From our Banana Ball post on Facebook.', 'threads-bananaball': 'From our Banana Ball post on Threads.' };
+      var PGA_SRC = { 'pga': 'From our PGA Tour link.', 'golf': 'From our PGA Tour link.', 'x-pga': 'From our PGA Tour post on X.', 'instagram-pga': 'From our PGA Tour post on Instagram.', 'tiktok-pga': 'From our PGA Tour post on TikTok.', 'facebook-pga': 'From our PGA Tour post on Facebook.', 'threads-pga': 'From our PGA Tour post on Threads.' };
+  // v0.47: friendly words for Premier League links (the code itself is still what gets saved in "source").
+  var EPL_SRC = { 'epl': 'From our Premier League link.', 'premierleague': 'From our Premier League link.', 'premier-league': 'From our Premier League link.', 'x-epl': 'From our Premier League post on X.', 'instagram-epl': 'From our Premier League post on Instagram.', 'tiktok-epl': 'From our Premier League post on TikTok.', 'facebook-epl': 'From our Premier League post on Facebook.', 'threads-epl': 'From our Premier League post on Threads.' };
+  // v0.48: friendly words for UFC links (the code itself is still what gets saved in "source").
+  var UFC_SRC = { 'ufc': 'From our UFC link.', 'mma': 'From our UFC link.', 'x-ufc': 'From our UFC post on X.', 'instagram-ufc': 'From our UFC post on Instagram.', 'tiktok-ufc': 'From our UFC post on TikTok.', 'facebook-ufc': 'From our UFC post on Facebook.', 'threads-ufc': 'From our UFC post on Threads.' };
+  var EURO_SRC = { 'laliga': 'From our La Liga link.', 'x-laliga': 'From our La Liga post on X.', 'bundesliga': 'From our Bundesliga link.', 'x-bundesliga': 'From our Bundesliga post on X.', 'seriea': 'From our Serie A link.', 'x-seriea': 'From our Serie A post on X.', 'ligue1': 'From our Ligue 1 link.', 'x-ligue1': 'From our Ligue 1 post on X.', 'euro-soccer': 'From our European Soccer link.', 'x-euro-soccer': 'From our European Soccer post on X.', 'instagram-euro-soccer': 'From our European Soccer post on Instagram.', 'tiktok-euro-soccer': 'From our European Soccer post on TikTok.' };
+  var EURO_OPTIN = { 'laliga': 'La Liga', 'x-laliga': 'La Liga', 'bundesliga': 'Bundesliga', 'x-bundesliga': 'Bundesliga', 'seriea': 'Serie A', 'x-seriea': 'Serie A', 'ligue1': 'Ligue 1', 'x-ligue1': 'Ligue 1', 'euro-soccer': 'La Liga, Bundesliga, Serie A and Ligue 1', 'x-euro-soccer': 'La Liga, Bundesliga, Serie A and Ligue 1', 'instagram-euro-soccer': 'La Liga, Bundesliga, Serie A and Ligue 1', 'tiktok-euro-soccer': 'La Liga, Bundesliga, Serie A and Ligue 1' };
+  // v0.50: friendly words for WNBA links (the code itself is still what gets saved in "source").
+  var WNBA_SRC = { 'wnba': 'From our WNBA link.', 'x-wnba': 'From our WNBA post on X.', 'instagram-wnba': 'From our WNBA post on Instagram.', 'tiktok-wnba': 'From our WNBA post on TikTok.', 'facebook-wnba': 'From our WNBA post on Facebook.', 'threads-wnba': 'From our WNBA post on Threads.' };
+  // v0.51: friendly words for NWSL & All Women's Sports links.
+  var NWSL_SRC = { 'nwsl': 'From our NWSL link.', 'x-nwsl': 'From our NWSL post on X.', 'instagram-nwsl': 'From our NWSL post on Instagram.', 'tiktok-nwsl': 'From our NWSL post on TikTok.', 'facebook-nwsl': 'From our NWSL post on Facebook.', 'threads-nwsl': 'From our NWSL post on Threads.' };
+  var WOMENS_SRC = { 'womens-sports': 'From our Women\'s Sports link.', 'x-womens-sports': 'From our Women\'s Sports post on X.', 'instagram-womens-sports': 'From our Women\'s Sports post on Instagram.', 'tiktok-womens-sports': 'From our Women\'s Sports post on TikTok.', 'facebook-womens-sports': 'From our Women\'s Sports post on Facebook.', 'threads-womens-sports': 'From our Women\'s Sports post on Threads.' };
+  // v0.52: friendly words for High-A Baseball links.
+  var HIGH_A_SRC = { 'high-a': 'From our High-A Baseball link.', 'higha': 'From our High-A Baseball link.', 'x-high-a': 'From our High-A Baseball post on X.', 'instagram-high-a': 'From our High-A Baseball post on Instagram.', 'tiktok-high-a': 'From our High-A Baseball post on TikTok.', 'facebook-high-a': 'From our High-A Baseball post on Facebook.', 'threads-high-a': 'From our High-A Baseball post on Threads.' };
+  // v0.53: friendly words for Single-A Baseball & All 120 MiLB Ballparks links.
+  var SINGLE_A_SRC = { 'single-a': 'From our Single-A Baseball link.', 'singlea': 'From our Single-A Baseball link.', 'x-single-a': 'From our Single-A Baseball post on X.', 'instagram-single-a': 'From our Single-A Baseball post on Instagram.', 'tiktok-single-a': 'From our Single-A Baseball post on TikTok.', 'facebook-single-a': 'From our Single-A Baseball post on Facebook.', 'threads-single-a': 'From our Single-A Baseball post on Threads.' };
+  var MILB_SRC = { 'milb': 'From our All 120 MiLB Ballparks link.', 'x-milb': 'From our All 120 MiLB Ballparks post on X.' };
+  // v0.54: friendly words for MLB Spring Training, NPB Japan, KBO South Korea, and All-Baseball links.
+  var SPRING_SRC = { 'spring-training': 'From our MLB Spring Training link.', 'springtraining': 'From our MLB Spring Training link.', 'x-spring-training': 'From our MLB Spring Training post on X.', 'instagram-spring-training': 'From our MLB Spring Training post on Instagram.', 'tiktok-spring-training': 'From our MLB Spring Training post on TikTok.' };
+  var NPB_SRC = { 'npb': 'From our NPB Japan Baseball link.', 'x-npb': 'From our NPB Japan Baseball post on X.', 'instagram-npb': 'From our NPB Japan Baseball post on Instagram.', 'tiktok-npb': 'From our NPB Japan Baseball post on TikTok.' };
+  var KBO_SRC = { 'kbo': 'From our KBO South Korea Baseball link.', 'x-kbo': 'From our KBO South Korea Baseball post on X.', 'instagram-kbo': 'From our KBO South Korea Baseball post on Instagram.', 'tiktok-kbo': 'From our KBO South Korea Baseball post on TikTok.' };
+  var ALL_BASEBALL_SRC = { 'all-baseball': 'From our Ultimate All-Baseball Journey link.', 'baseball': 'From our Ultimate All-Baseball Journey link.', 'x-all-baseball': 'From our Ultimate All-Baseball Journey post on X.', 'instagram-all-baseball': 'From our Ultimate All-Baseball Journey post on Instagram.', 'tiktok-all-baseball': 'From our Ultimate All-Baseball Journey post on TikTok.', 'facebook-all-baseball': 'From our Ultimate All-Baseball Journey post on Facebook.', 'threads-all-baseball': 'From our Ultimate All-Baseball Journey post on Threads.' };
+  // v0.55: friendly words for Collectibles Vault & Digital Autograph Pad links.
+  var COLLECT_SRC = { 'collectibles': 'From our Collectibles Vault link.', 'vault': 'From our Collectibles Vault link.', 'autograph': 'From our Digital Autograph Pad link.', 'autographs': 'From our Digital Autograph Pad link.', 'x-collectibles': 'From our Collectibles Vault post on X.', 'x-autograph': 'From our Digital Autograph Pad post on X.', 'instagram-collectibles': 'From our Collectibles Vault post on Instagram.', 'instagram-autograph': 'From our Digital Autograph Pad post on Instagram.', 'tiktok-collectibles': 'From our Collectibles Vault post on TikTok.', 'tiktok-autograph': 'From our Digital Autograph Pad post on TikTok.', 'facebook-collectibles': 'From our Collectibles Vault post on Facebook.', 'threads-collectibles': 'From our Collectibles Vault post on Threads.' };
+  // v0.38.1: links may use ?src= or ?ref= (for example ?ref=x-pwhl); src wins if both are present.
+  var urlSrc = (params.get('src') || params.get('ref') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40);
+  var heard = document.getElementById('heard');
+  if (urlSrc) {
+    if (KNOWN[urlSrc]) heard.value = urlSrc;
+    var note = document.getElementById('srcnote');
+    note.textContent = PWHL_SRC[urlSrc] || AAA_SRC[urlSrc] || MLS_SRC[urlSrc] || AA_SRC[urlSrc] || NASCAR_SRC[urlSrc] || F1_SRC[urlSrc] || BANANA_SRC[urlSrc] || PGA_SRC[urlSrc] || EPL_SRC[urlSrc] || UFC_SRC[urlSrc] || EURO_SRC[urlSrc] || WNBA_SRC[urlSrc] || NWSL_SRC[urlSrc] || WOMENS_SRC[urlSrc] || HIGH_A_SRC[urlSrc] || SINGLE_A_SRC[urlSrc] || MILB_SRC[urlSrc] || SPRING_SRC[urlSrc] || NPB_SRC[urlSrc] || KBO_SRC[urlSrc] || ALL_BASEBALL_SRC[urlSrc] || COLLECT_SRC[urlSrc] || (urlSrc === 'friend' ? 'A friend sent you.' : 'From our ' + (urlSrc === 'threads' ? 'Threads' : (KNOWN[urlSrc] || urlSrc)) + ' link.');
+    note.hidden = false;
+    var optInName = PWHL_SRC[urlSrc] ? 'PWHL' : AAA_SRC[urlSrc] ? 'Triple-A' : MLS_SRC[urlSrc] ? 'MLS' : AA_SRC[urlSrc] ? 'Double-A' : NASCAR_SRC[urlSrc] ? 'NASCAR' : F1_SRC[urlSrc] ? 'Formula 1' : BANANA_SRC[urlSrc] ? 'Banana Ball' : PGA_SRC[urlSrc] ? 'PGA Tour' : EPL_SRC[urlSrc] ? 'Premier League' : UFC_SRC[urlSrc] ? 'UFC' : EURO_OPTIN[urlSrc] || (WNBA_SRC[urlSrc] ? 'WNBA' : NWSL_SRC[urlSrc] ? 'NWSL' : WOMENS_SRC[urlSrc] ? 'PWHL, WNBA and NWSL' : HIGH_A_SRC[urlSrc] ? 'High-A' : SINGLE_A_SRC[urlSrc] ? 'Single-A' : MILB_SRC[urlSrc] ? 'Triple-A, Double-A, High-A and Single-A' : SPRING_SRC[urlSrc] ? 'Spring Training' : NPB_SRC[urlSrc] ? 'NPB' : KBO_SRC[urlSrc] ? 'KBO' : ALL_BASEBALL_SRC[urlSrc] ? 'All Baseball (MLB, MiLB, Spring Training, Banana Ball, NPB and KBO)' : '');
+    if (COLLECT_SRC[urlSrc]) {
+      var ctip = document.getElementById('sporttip');
+      if (ctip) { ctip.textContent = 'Tip: once you open the app, find the Collectibles Vault in More \u2192 Progress, in your Journal, or on any stadium page.'; ctip.hidden = false; }
+    }
+    if (optInName) {
+      var tip = document.getElementById('sporttip');
+      if (tip) { tip.textContent = 'Tip: once you open the app, turn ' + optInName + ' on in More \u2192 My sports.'; tip.hidden = false; }
+    }
+  }
+  // v0.38.1: sign-up source tracking approved by Ryan (Dec 16, 2026) and applied to the database. On by default.
+  // Set window.ST_TESTER_ATTRIBUTION_V2 = false before this script to fall back to the original sign-up function.
+  window.ST_TESTER_ATTRIBUTION_V2 = window.ST_TESTER_ATTRIBUTION_V2 !== false;
+  if (window.ST_TESTER_ATTRIBUTION_V2 === true) document.getElementById('leaguewrap').hidden = false;
+  var f = document.getElementById('f'), err = document.getElementById('err'), go = document.getElementById('go');
+  var emailEl = document.getElementById('email'), consentEl = document.getElementById('consent');
+
+  // ---------- anonymous, consent-respecting counts: page view, form start, submit ----------
+  // Same rules as the app's usage stats: off when no token is built in, off when the browser sends Do Not Track or
+  // Global Privacy Control, and off when the fan turned "Share anonymous usage stats" off in the app on this browser.
+  // Sends only the event name, the link's source tag (?src= / ?ref=), the link's utm_source and utm_campaign (cleaned, if present),
+  // the platform and a random id kept on this device.
+  // Never the email, name or anything typed. No cookies, no person profiles.
+  var anonId = null;
+  function statsAllowed() {
+    if (!/^[A-Za-z0-9_-]+$/.test(PH_KEY)) return false;
+    var n = navigator || {};
+    if (n.doNotTrack === '1' || window.doNotTrack === '1' || n.msDoNotTrack === '1' || n.globalPrivacyControl === true) return false;
+    try {
+      var pref = localStorage.getItem('stadium-tours/analytics-pref/v1');
+      if (pref === 'off' || pref === '"off"') return false;
+    } catch (e) {}
+    return true;
+  }
+  function getAnonId() {
+    if (anonId) return anonId;
+    try { anonId = localStorage.getItem('stadium-tours/testers-anon-id/v1'); } catch (e) {}
+    if (!anonId) {
+      anonId = 't-' + (window.crypto && crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(16).slice(2));
+      try { localStorage.setItem('stadium-tours/testers-anon-id/v1', anonId); } catch (e) {}
+    }
+    return anonId;
+  }
+  function platform() {
+    var ua = navigator.userAgent || '';
+    if (/iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return 'ipad';
+    if (/iPhone|iPod/.test(ua)) return 'iphone';
+    if (/Android/.test(ua)) return /Mobile/.test(ua) ? 'android_phone' : 'android_tablet';
+    return 'computer';
+  }
+  // utm_source / utm_campaign for the anonymous counts: lower-cased, only [a-z0-9_-], at most 40 characters.
+  function cleanUtm(k) { return (params.get(k) || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40); }
+  function count(event) {
+    try {
+      if (!statsAllowed()) return;
+      var props = { source: urlSrc || 'direct', platform: platform(), page: 'testers', $process_person_profile: false, $geoip_disable: true };
+      var utmS = cleanUtm('utm_source'), utmC = cleanUtm('utm_campaign');
+      if (utmS) props.utm_source = utmS;
+      if (utmC) props.utm_campaign = utmC;
+      var body = JSON.stringify({
+        api_key: PH_KEY, event: event, distinct_id: getAnonId(),
+        properties: props
+      });
+      var url = 'https://us.i.posthog.com/i/v0/e/';
+      if (navigator.sendBeacon) { navigator.sendBeacon(url, new Blob([body], { type: 'text/plain' })); }
+      else { fetch(url, { method: 'POST', body: body, keepalive: true, headers: { 'Content-Type': 'text/plain' } }).catch(function () {}); }
+    } catch (e) {}
+  }
+  count('tester_page_view');
+  var started = false;
+  function formStart() { if (started) return; started = true; count('tester_form_start'); }
+  f.addEventListener('focusin', formStart);
+  f.addEventListener('input', formStart);
+  f.addEventListener('change', formStart);
+
+  function showErr(msg, focus) {
+    err.textContent = msg; err.hidden = false;
+    emailEl.removeAttribute('aria-invalid'); consentEl.removeAttribute('aria-invalid');
+    if (focus) { focus.setAttribute('aria-invalid', 'true'); focus.focus(); }
+  }
+  function clearErr() { err.hidden = true; emailEl.removeAttribute('aria-invalid'); consentEl.removeAttribute('aria-invalid'); }
+
+  var sending = false;
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (sending) return;
+    clearErr();
+    var email = emailEl.value.trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email) || email.length > 254 || email.length < 6) return showErr('Please enter a valid email address.', emailEl);
+    if (!consentEl.checked) return showErr('Please tick the box so we can email you about testing.', consentEl);
+    if (navigator.onLine === false) return showErr('You seem to be offline. Your email is still here. Reconnect and tap “Join the tester list” again.', null);
+    var dev = f.querySelector('input[name=device]:checked');
+    var sports = [].map.call(f.querySelectorAll('input[name=sports]:checked'), function (c) { return c.value; });
+    var body = {
+      p_email: email,
+      p_consent: true,
+      p_first_name: document.getElementById('first').value.trim() || null,
+      p_device: dev ? dev.value : null,
+      p_favorite_team: document.getElementById('team').value.trim() || null,
+      p_sports: sports,
+      p_source: urlSrc || heard.value || null,
+      p_honeypot: document.getElementById('website').value || null,
+      p_user_agent: (navigator.userAgent || '').slice(0, 200)
+    };
+    sending = true; go.disabled = true; go.textContent = 'Sending…';
+    // v0.38.1 attribution (approved and applied: supabase/migrations/20261216212826_tester_signup_attribution.sql).
+    // On by default; sends the UTM tags, referring site and optional league to the new submit_tester_signup_v2.
+    var rpc = 'submit_tester_signup';
+    if (window.ST_TESTER_ATTRIBUTION_V2 === true) {
+      var qp = new URLSearchParams(location.search);
+      var cut = function (k, n) { var v = (qp.get(k) || '').trim(); return v ? v.slice(0, n) : null; };
+      var leagueEl = document.getElementById('league');
+      body.p_utm_source = cut('utm_source', 80);
+      body.p_utm_medium = cut('utm_medium', 80);
+      body.p_utm_campaign = cut('utm_campaign', 120);
+      body.p_utm_content = cut('utm_content', 120);
+      body.p_referrer = (document.referrer || '').slice(0, 300) || null;
+      body.p_brought_by_league = leagueEl && leagueEl.value ? leagueEl.value : null;
+      rpc = 'submit_tester_signup_v2';
+    }
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 20000) : null;
+    fetch(SUPABASE_URL + '/rest/v1/rpc/' + rpc, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', apikey: SUPABASE_KEY, Authorization: 'Bearer ' + SUPABASE_KEY },
+      body: JSON.stringify(body),
+      signal: ctrl ? ctrl.signal : undefined
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; });
+    }).then(function (res) {
+      if (timer) clearTimeout(timer);
+      if (!res.ok || !res.j || res.j.ok !== true) {
+        var m = res.j && res.j.message && /valid email|tick the box/.test(res.j.message) ? res.j.message : 'Sorry, that didn’t go through. Please try again in a moment.';
+        throw new Error(m);
+      }
+      count('tester_signup_submitted');
+      var first = body.p_first_name;
+      document.getElementById('thanks').textContent = first ? ', ' + first : '';
+      f.hidden = true;
+      var d = document.getElementById('done'); d.hidden = false; d.focus();
+    }).catch(function (e2) {
+      if (timer) clearTimeout(timer);
+      var msg = e2 && e2.message ? e2.message : '';
+      if (!msg || msg === 'Failed to fetch' || /network|abort|load failed/i.test(msg) || (e2 && e2.name === 'AbortError')) {
+        msg = navigator.onLine === false
+          ? 'You seem to be offline. Your email is still here. Reconnect and tap “Join the tester list” again.'
+          : 'Sorry, that didn’t go through. Check your connection and try again. Your email is still here.';
+      }
+      showErr(msg, null);
+    }).then(function () {
+      sending = false; go.disabled = false; go.textContent = 'Join the tester list';
+    });
+  });
+
+})();
+</script>
+</body></html>
